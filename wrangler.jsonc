@@ -3,7 +3,6 @@
   "name": "pharma-pro",
   "compatibility_date": "2026-12-20",
   "assets": {
-    "directory": "./",
-    "binding": "ASSETS"
+    "directory": "./"
   }
 }
